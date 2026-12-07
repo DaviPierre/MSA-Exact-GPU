@@ -1,4 +1,3 @@
-
 #include <stdio.h>
 #include "imports/tests-msa.h"
 
