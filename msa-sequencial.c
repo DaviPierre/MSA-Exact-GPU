@@ -16,12 +16,16 @@ static size_t indice_linear(size_t i, size_t j, size_t k, size_t M, size_t P)
 
 static int custo_par(char a, char b)
 {
-    return a == b ? MATCH : MISMATCH;
+    if (a == b) {return MATCH;}
+
+    else{return MISMATCH;}
 }
 
 static int minimo(int a, int b)
 {
-    return a < b ? a : b;
+    if(a < b){return a;}
+
+    else{return b;}
 }
 
 static void inicializar_matriz(int *D, const char *s1, const char *s2, const char *s3, size_t N, size_t M, size_t P)
