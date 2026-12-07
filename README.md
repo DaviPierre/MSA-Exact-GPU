@@ -14,10 +14,6 @@ Implementacao C11 do Codigo 6 e da Eq. 6.2 do TCC, com as condicoes de contorno 
 
 # Justificativa matemática da inicialização da matriz de MSA
 
-**Contexto:** implementação sequencial do alinhamento múltiplo exato de três sequências — TCC de Davi Pierre, Universidade de Brasília.
-
-**Decisão aprovada em:** 7 de dezembro de 2026.
-
 ## 1. Contextualização
 
 O algoritmo utiliza uma matriz tridimensional de programação dinâmica D, de dimensões (N+1) × (M+1) × (P+1), para armazenar os menores custos de alinhamento dos prefixos de três sequências. A Equação 6.2 do TCC (p. 56) estabelece sete transições possíveis para cada célula interna.
@@ -81,12 +77,3 @@ for (size_t k = 1; k <= P; ++k)
 
 A matriz permanece integralmente alocada e preenchida em memória antes da extração do escore final. A alteração não modifica a complexidade assintótica do algoritmo.
 
-## 6. Validação experimental
-
-A execução de `make test` após a alteração produziu 10/10 testes aprovados, sem necessidade de alterar os valores esperados da suíte original. Em particular, T07 voltou a retornar 3 e T08 voltou a retornar 11, conforme os resultados esperados. Essa bateria constitui evidência de corretude nos casos avaliados, não uma demonstração exaustiva da implementação.
-
-## 7. Referência interna
-
-PIERRE, Davi. *Alinhamento Múltiplo de 3 Sequências Usando Unidades de Processamento Gráfico*. Universidade de Brasília, 2026. Seções 3.1 e 3.1.2 (Código 6), pp. 35–38, e Seção 6.2 (Equação 6.2), pp. 55–56.
-
-A decisão deverá ser preservada nas futuras implementações paralelas para garantir que as comparações de corretude e desempenho utilizem a mesma especificação matemática.
