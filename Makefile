@@ -4,7 +4,7 @@ CPPFLAGS = -Iimports
 
 TARGET = executar-tests
 SRC = executar-tests.c
-HEADERS = imports/tests-msa.h
+HEADERS = imports/tests-msa.h imports/msa-sequencial.h
 MSA_SRC ?= msa-sequencial.c
 
 .PHONY: all test check clean rebuild

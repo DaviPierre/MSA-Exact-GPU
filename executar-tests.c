@@ -1,8 +1,6 @@
 #include <stdio.h>
-#include "imports/tests-msa.h"
-
-// Exepmlo da implementação do algorítimo sequencial
-extern int msa_sequencial(const char *s1, const char *s2, const char *s3);
+#include "tests-msa.h"
+#include "msa-sequencial.h"
 
 int main(void) {
     size_t aprovados = 0;
@@ -18,4 +16,3 @@ int main(void) {
     printf("Total: %zu/%zu testes aprovados\n", aprovados, (size_t)TOTAL_TESTES_MSA);
     return aprovados == TOTAL_TESTES_MSA ? 0 : 1;
 }
-
