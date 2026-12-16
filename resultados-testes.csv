@@ -1,0 +1,11 @@
+id,descricao,n,m,p,esperado,obtido,tempo_ms,status
+T01,"Sequencias identicas",5,5,5,0,0,0.007175,OK
+T02,"Substituicao",5,5,5,2,2,0.005770,OK
+T03,"Divergencia completa",5,5,5,15,15,0.005022,OK
+T04,"Insercao",6,7,6,2,2,0.012023,OK
+T05,"Remocao",7,6,6,2,2,0.009477,OK
+T06,"Comprimentos diferentes",5,7,9,6,6,0.009861,OK
+T07,"Caracteres repetidos",7,6,5,3,3,0.007729,OK
+T08,"Ordem invertida",8,8,8,11,11,0.021155,OK
+T09,"Multiplas substituicoes",10,10,10,4,4,0.033665,OK
+T10,"Tamanho 15",15,15,15,3,3,0.085634,OK

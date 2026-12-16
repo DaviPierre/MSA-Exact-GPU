@@ -1,0 +1,21 @@
+id,descricao,n,m,p,esperado,obtido,tempo_ms,status
+B01,"Sequencias identicas",50,50,50,0,0,3.888967,OK
+B02,"Substituicao pontual",55,55,55,2,2,4.090310,OK
+B03,"Divergencia completa",60,60,60,180,180,4.425720,OK
+B04,"Insercao interna",65,66,65,2,2,6.688824,OK
+B05,"Remocao de cinco caracteres",72,67,72,5,5,8.505712,OK
+B06,"Comprimentos diferentes",50,75,100,75,75,10.613425,OK
+B07,"Caracteres repetidos",95,85,70,35,35,8.702312,OK
+B08,"Ordem invertida",80,80,80,68,68,11.357983,OK
+B09,"Multiplas substituicoes",90,90,90,22,22,14.910657,OK
+B10,"Divergencia aleatoria - tamanho 100",100,100,100,133,133,24.661145,OK
+B11,"Sequencias identicas - 600",600,600,600,0,0,4054.610703,OK
+B12,"Substituicao pontual",610,610,610,2,2,4293.914552,OK
+B13,"Divergencia completa",620,620,620,1860,1860,3555.337209,OK
+B14,"Insercao interna de 20 caracteres",630,650,630,40,40,4938.938564,OK
+B15,"Remocao de 30 caracteres",650,620,650,30,30,5016.494689,OK
+B16,"Comprimentos diferentes",600,650,700,150,150,5127.338912,OK
+B17,"Caracteres repetidos",690,665,640,75,75,4369.436531,OK
+B18,"Ordem invertida",680,680,680,607,607,6912.764558,OK
+B19,"Multiplas substituicoes",690,690,690,85,85,6281.455634,OK
+B20,"Divergencia aleatoria - tamanho 700",700,700,700,888,888,8144.598359,OK

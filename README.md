@@ -174,3 +174,7 @@ agora realiza os vinte casos em sequência e demanda significativamente mais
 tempo que a versão anterior. Não foram modificadas as flags do Makefile.
 
 ## Validação
+Abaixo são apresentados as tabelas de resultados dos testes de controle e dos testes de limites.
+![Resultados dos testes de controle](./pictures/tests.png)
+
+![Resultados dos testes grandes](./pictures/big-tests.png)
