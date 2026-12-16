@@ -174,7 +174,21 @@ agora realiza os vinte casos em sequência e demanda significativamente mais
 tempo que a versão anterior. Não foram modificadas as flags do Makefile.
 
 ## Validação
-Abaixo são apresentados as tabelas de resultados dos testes de controle e dos testes de limites.
+
+A validação da implementação sequencial do algoritmo de MSA foi realizada por meio de duas suítes de testes automatizados, totalizando 30 casos de teste. O objetivo é verificar a corretude das pontuações obtidos e analisar o comportamento do algoritmo diante de diferentes comprimentos e composições de sequências.
+
+Para cada caso, são apresentados os comprimentos das três sequências, a pontuação esperada, a pontuação obtida, o tempo de execução em milissegundos e o status de aprovação.
+
+### Testes de controle
+
+Esta suíte é composta por 10 casos de teste com sequências de 5 a 15 caracteres, destinados à verificação das funcionalidades fundamentais do algoritmo e da aplicação correta da equação de recorrência.
+
 ![Resultados dos testes de controle](./pictures/tests.png)
 
-![Resultados dos testes grandes](./pictures/big-tests.png)
+### Testes de limites
+
+Esta suíte é composta por 20 casos de teste, com sequências distribuídas em duas faixas de comprimento: de 50 a 100 caracteres e de 600 a 700 caracteres. Seu objetivo é avaliar a corretude do algoritmo diante de instâncias maiores, bem como observar o impacto do crescimento das sequências sobre o tempo de execução.
+
+![Resultados dos testes de limites](./pictures/big-tests.png)
+
+Os resultados obtidos estabelecem uma referência inicial para a validação das futuras implementações paralelas em CUDA. Os tempos registrados também servirão de subsídio para os experimentos de desempenho e as análises de aceleração (*speedup*).
