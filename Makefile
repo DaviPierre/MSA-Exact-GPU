@@ -4,10 +4,10 @@ CPPFLAGS = -Iimports
 
 TARGET = executar-tests
 SRC = executar-tests.c
-HEADERS = imports/tests-msa.h imports/msa-sequencial.h
+HEADERS = imports/tests-msa.h imports/big-tests-msa.h imports/msa-sequencial.h
 MSA_SRC ?= msa-sequencial.c
 
-.PHONY: all test check clean rebuild
+.PHONY: all test big-test check clean rebuild
 
 all: $(TARGET)
 
@@ -16,6 +16,9 @@ $(TARGET): $(SRC) $(MSA_SRC) $(HEADERS)
 
 test: $(TARGET)
 	./$(TARGET)
+
+big-test: $(TARGET)
+	./$(TARGET) --big
 
 check: $(SRC) $(HEADERS)
 	$(CC) $(CPPFLAGS) $(CFLAGS) -fsyntax-only $(SRC)
