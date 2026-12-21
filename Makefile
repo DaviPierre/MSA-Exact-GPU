@@ -12,7 +12,7 @@ MSA_SRC ?= msa-sequencial.c
 all: $(TARGET)
 
 $(TARGET): $(SRC) $(MSA_SRC) $(HEADERS)
-	$(CC) $(CPPFLAGS) $(CFLAGS) $(SRC) $(MSA_SRC) $(TARGET)
+	$(CC) $(CPPFLAGS) $(CFLAGS) $(SRC) $(MSA_SRC) -o $(TARGET)
 
 test: $(TARGET)
 	./$(TARGET)
