@@ -53,3 +53,16 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# arquivos a parte
+docs/
+
+
+
+
+
+
+
+
+
+
